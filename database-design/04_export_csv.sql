@@ -1,0 +1,1 @@
+\copy Reconstructed TO 'normalized_database.csv' CSV HEADER;
